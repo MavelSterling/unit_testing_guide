@@ -1,8 +1,0 @@
-{
-  // Workaround: si el editor Markdown de Cursor/VS Code crashea,
-  // abre los .md como texto plano para poder editar el README sin errores.
-  "files.associations": {
-    "*.md": "plaintext"
-  }
-}
-
